@@ -1,13 +1,20 @@
 [**RC-Car**](Home)
 
-**Desktop Application**
 
-- [Application](DesktopApplication)
-    * [Graphics User Interface](GraphicsUserInterface)
-    * [Vehicle Control](VehicleControl)
-    * [Video](Video)
-- [Raspberry Pi](RaspberryPi)
-    * [Micro-Controller](RPIMicroController)
-    * [Server](Server)
-- [Micro-Controller](MicroController)
-    * [Communications Protocol](Protocol)
+***
+
+[Desktop Application](DesktopApplication)
+- [Graphics User Interface](GraphicsUserInterface)
+- [Vehicle Control](VehicleControl)
+- [Video](Video)
+
+***
+
+[Raspberry Pi](RaspberryPi)
+- [Micro-Controller](RPIMicroController)
+- [Server](Server)
+
+***
+
+[Micro-Controller](MicroController)
+- [Communications Protocol](Protocol)
