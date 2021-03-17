@@ -10,8 +10,8 @@ network, thus no security measure to prohibit adversaries from gaining control, 
 
 The desktop application consists of three packages/modules each handling a part of the application's responsibilities
 
-- [Graphics User Interface](Graphics%20User%20Interface)
-- [Vehicle Control](Vehicle%20Control)
+- [Graphics User Interface](GraphicsUserInterface)
+- [Vehicle Control](VehicleControl)
 - [Video](Video)
 
 ## Configuration
