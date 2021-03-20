@@ -17,6 +17,10 @@ List of major components.
 
 ## Setup
 
+### Controller
+
+The configuration for this vehicle is pre-loaded in the ``application.py``, and accessed with ``-config=MiniCar``
+
 ### Raspberry Pi
 
 The used RPI Zero is mounted on the front of the car, with the camera inside the case, pointing forwards.
