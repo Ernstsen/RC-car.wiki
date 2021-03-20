@@ -13,6 +13,7 @@
 
 [Raspberry Pi](RaspberryPi)
 
+- [Setting Up](Setup)
 - [Micro-Controller](RPIMicroController)
 - [Server](Server)
 
